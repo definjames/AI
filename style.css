@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f0f0f;
+    color: white;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #ff1e1e;
+}
+
+.tabs button {
+    background: #1a1a1a;
+    color: #ff1e1e;
+    border: 1px solid #ff1e1e;
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tabs button:hover {
+    background: #ff1e1e;
+    color: black;
+}
+
+.tabContent {
+    display: none;
+    background: #1a1a1a;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+    background: #000;
+    color: white;
+    border: 1px solid #ff1e1e;
+}
+
+button {
+    padding: 8px 12px;
+}
+
+.runBtn {
+    background: #ff1e1e;
+    color: black;
+    font-weight: bold;
+}
+
+ol {
+    text-align: left;
+    margin-top: 15px;
+}

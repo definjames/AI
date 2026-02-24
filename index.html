@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invigilation Allocation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Exam Invigilation Allocation </h1>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <button onclick="openTab('teachers')">Invigilators</button>
+        <button onclick="openTab('classes')">Classes</button>
+        <button onclick="openTab('allocation')">Run Allocation</button>
+    </div>
+
+    <!-- Invigilators -->
+    <div id="teachers" class="tabContent">
+        <h2>Manage Invigilators</h2>
+        <input type="text" id="teacherName" placeholder="Name">
+        <input type="text" id="teacherSubject" placeholder="Subject">
+        <button onclick="addTeacher()">Add</button>
+        <ol id="teacherList"></ol>
+    </div>
+
+    <!-- Classes -->
+    <div id="classes" class="tabContent">
+        <h2>Manage Classes</h2>
+        <input type="text" id="className" placeholder="Class Name">
+        <input type="text" id="classSubject" placeholder="Subject">
+        <input type="text" id="timeSlot" placeholder="Time Slot">
+        <button onclick="addClass()">Add</button>
+        <ol id="classList"></ol>
+    </div>
+
+    <!-- Allocation + Result -->
+    <div id="allocation" class="tabContent">
+        <h2>Run Allocation & View Results</h2>
+        <button class="runBtn" onclick="allocate()">Run</button>
+        <ol id="resultList"></ol>
+        <h3 id="totalCost"></h3>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
